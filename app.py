@@ -65,13 +65,15 @@ def obtener_agenda():
                 pass
 
         ligas[liga].append({
-            "local": local,
-            "visitante": visitante,
-            "estado": estado,
-            "minuto": minuto,
-            "goles_local": gl,
-            "goles_visitante": gv
-        })
+    "local": local,
+    "visitante": visitante,
+    "estado": estado,
+    "minuto": minuto,
+    "goles_local": gl,
+    "goles_visitante": gv,
+    "horario": horario
+})
+
 
     return ligas
 
